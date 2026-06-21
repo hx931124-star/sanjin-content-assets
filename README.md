@@ -1,0 +1,1 @@
+# sanjin-content-assets
